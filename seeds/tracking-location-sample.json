@@ -1,0 +1,10 @@
+{
+  "trackerCode": "IMEI-DEMO-0001",
+  "latitude": -23.55052,
+  "longitude": -46.633308,
+  "speed": 60,
+  "direction": 180,
+  "ignition": true,
+  "battery": 90,
+  "gpsSignal": true
+}

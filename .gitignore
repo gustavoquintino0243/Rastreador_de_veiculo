@@ -1,0 +1,12 @@
+#BACKEND
+backend/node_modules
+backend/.env
+backend/dist
+
+#FRONTEND
+frontend/node_modules
+frontend/.env
+frontend/dist
+
+#DOCS
+

@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS users (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  name VARCHAR(150) NOT NULL,
+  email VARCHAR(150) NOT NULL,
+  password_hash VARCHAR(255) NOT NULL,
+  phone VARCHAR(20) NULL,
+  mobile VARCHAR(20) NULL,
+  cpf VARCHAR(14) NOT NULL,
+  address VARCHAR(255) NULL,
+  city VARCHAR(120) NULL,
+  state VARCHAR(2) NULL,
+  zipcode VARCHAR(12) NULL,
+  role ENUM('ADMIN', 'CLIENTE') NOT NULL,
+  status ENUM('ATIVO', 'INATIVO') NOT NULL DEFAULT 'ATIVO',
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_users_email (email),
+  UNIQUE KEY uq_users_cpf (cpf),
+  KEY idx_users_role (role),
+  KEY idx_users_status (status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
